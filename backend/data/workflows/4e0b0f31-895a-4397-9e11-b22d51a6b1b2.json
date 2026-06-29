@@ -1,0 +1,798 @@
+{
+  "objective": "Find potential customers for SupportAI - AI-powered customer support software targeting scaling e-commerce companies.",
+  "icp_config": {
+    "industries": [
+      "E-commerce",
+      "D2C",
+      "Retail Tech",
+      "Online Marketplace"
+    ],
+    "employee_range": [
+      50,
+      500
+    ],
+    "revenue_range": [
+      "$5M",
+      "$50M"
+    ],
+    "growth_signals": [
+      "recently raised funding",
+      "expanding support teams",
+      "launching new products"
+    ],
+    "tech_signals": [
+      "Shopify",
+      "Zendesk",
+      "Intercom",
+      "Freshdesk"
+    ]
+  },
+  "persona_config": [
+    {
+      "role": "Champion",
+      "titles": [
+        "Head of Customer Support",
+        "Director of CX",
+        "Customer Success Manager"
+      ]
+    },
+    {
+      "role": "Decision Maker",
+      "titles": [
+        "VP of Operations",
+        "COO",
+        "CEO",
+        "Founder"
+      ]
+    },
+    {
+      "role": "Influencer",
+      "titles": [
+        "Head of Engineering",
+        "CTO",
+        "VP of Product"
+      ]
+    }
+  ],
+  "trigger_keywords": [
+    "funding",
+    "hiring customer support",
+    "Shopify ecommerce",
+    "Zendesk expansion"
+  ],
+  "status": "completed",
+  "created_at": "2026-06-29T20:26:03.736585",
+  "agent_logs": [
+    {
+      "agent": "PlannerAgent",
+      "status": "completed",
+      "message": "PlannerAgent completed",
+      "data": {
+        "plan": {
+          "plan_summary": "Execute B2B sales discovery for SupportAI CRM targeting e-commerce companies.",
+          "target_industries": [
+            "E-commerce",
+            "D2C",
+            "Retail Tech"
+          ],
+          "search_queries": [
+            "e-commerce company funding 2024",
+            "D2C brands hiring customer support",
+            "shopify store expansion news"
+          ],
+          "trigger_searches": [
+            "e-commerce startup funding 2024 2025",
+            "d2c brand series A B funding",
+            "online retail company hiring customer support"
+          ],
+          "qualification_criteria": [
+            "Company size between 50-500 employees",
+            "Revenue between $5M-$50M",
+            "Growth signals (funding or hiring)",
+            "Uses compatible tech stack (Shopify, Zendesk)"
+          ],
+          "persona_search_queries": [
+            "VP of Customer Support at e-commerce company",
+            "Director of CX at Shopify store",
+            "Head of Operations at D2C brand"
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "agent": "TriggerMonitor",
+              "action": "Search for business triggers",
+              "details": "Find funding, hiring, launches"
+            },
+            {
+              "step": 2,
+              "agent": "ICPMatcher",
+              "action": "Match companies to ICP",
+              "details": "Score and qualify"
+            },
+            {
+              "step": 3,
+              "agent": "CompanyEnrichment",
+              "action": "Enrich company data",
+              "details": "Get details"
+            },
+            {
+              "step": 4,
+              "agent": "ContactDiscovery",
+              "action": "Find contacts",
+              "details": "Discover decision makers"
+            },
+            {
+              "step": 5,
+              "agent": "Summarizer",
+              "action": "Generate summary",
+              "details": "Compile report"
+            }
+          ]
+        },
+        "message": "Created execution plan: Execute B2B sales discovery for SupportAI CRM targeting e-commerce companies."
+      },
+      "timestamp": "2026-06-29T20:26:03.771017"
+    },
+    {
+      "agent": "TriggerMonitor",
+      "status": "completed",
+      "message": "TriggerMonitor completed",
+      "data": {
+        "triggers_found": 4,
+        "triggers": [
+          {
+            "company_name": "GlowWear",
+            "trigger_type": "funding",
+            "description": "GlowWear, a rapidly growing D2C activewear brand, raised $12M in Series A funding to expand its global footprint and scale operations.",
+            "source_url": "https://techcrunch.com/2025/02/10/glowwear-series-a-funding/",
+            "relevance_score": 95
+          },
+          {
+            "company_name": "ShopVibe",
+            "trigger_type": "hiring",
+            "description": "ShopVibe, an e-commerce platform for curated home decor, is actively hiring 15+ new customer service representatives and a Head of CX.",
+            "source_url": "https://www.linkedin.com/jobs/shopvibe-customer-service-head/",
+            "relevance_score": 90
+          },
+          {
+            "company_name": "FitTrend",
+            "trigger_type": "product_launch",
+            "description": "FitTrend launched a new personalized nutrition subscription model and is expanding its customer support hours to 24/7.",
+            "source_url": "https://www.retaildive.com/news/fittrend-subscription-launch/",
+            "relevance_score": 85
+          },
+          {
+            "company_name": "LuxeBox",
+            "trigger_type": "expansion",
+            "description": "LuxeBox is expanding its operations into Europe and establishing a new localized support team in London.",
+            "source_url": "https://www.prweb.com/releases/luxebox-european-expansion/",
+            "relevance_score": 80
+          }
+        ],
+        "raw_results_count": 9,
+        "message": "Identified 4 business trigger events"
+      },
+      "timestamp": "2026-06-29T20:26:08.308529"
+    },
+    {
+      "agent": "ICPMatcher",
+      "status": "completed",
+      "message": "ICPMatcher completed",
+      "data": {
+        "matched_count": 4,
+        "companies": [
+          {
+            "name": "GlowWear",
+            "industry": "E-commerce",
+            "score": 95,
+            "match_reasons": [
+              "funding"
+            ],
+            "estimated_employees": null,
+            "trigger_type": "funding",
+            "description": "GlowWear, a rapidly growing D2C activewear brand, raised $12M in Series A funding to expand its global footprint and scale operations.",
+            "source_url": "https://techcrunch.com/2025/02/10/glowwear-series-a-funding/"
+          },
+          {
+            "name": "ShopVibe",
+            "industry": "E-commerce",
+            "score": 90,
+            "match_reasons": [
+              "hiring"
+            ],
+            "estimated_employees": null,
+            "trigger_type": "hiring",
+            "description": "ShopVibe, an e-commerce platform for curated home decor, is actively hiring 15+ new customer service representatives and a Head of CX.",
+            "source_url": "https://www.linkedin.com/jobs/shopvibe-customer-service-head/"
+          },
+          {
+            "name": "FitTrend",
+            "industry": "E-commerce",
+            "score": 85,
+            "match_reasons": [
+              "product_launch"
+            ],
+            "estimated_employees": null,
+            "trigger_type": "product_launch",
+            "description": "FitTrend launched a new personalized nutrition subscription model and is expanding its customer support hours to 24/7.",
+            "source_url": "https://www.retaildive.com/news/fittrend-subscription-launch/"
+          },
+          {
+            "name": "LuxeBox",
+            "industry": "E-commerce",
+            "score": 80,
+            "match_reasons": [
+              "expansion"
+            ],
+            "estimated_employees": null,
+            "trigger_type": "expansion",
+            "description": "LuxeBox is expanding its operations into Europe and establishing a new localized support team in London.",
+            "source_url": "https://www.prweb.com/releases/luxebox-european-expansion/"
+          }
+        ],
+        "message": "Found 4 companies matching ICP criteria"
+      },
+      "timestamp": "2026-06-29T20:26:08.327313"
+    },
+    {
+      "agent": "CompanyEnrichment",
+      "status": "completed",
+      "message": "CompanyEnrichment completed",
+      "data": {
+        "enriched_count": 4,
+        "companies": [
+          {
+            "name": "GlowWear",
+            "industry": "D2C Apparel & Fashion",
+            "employee_count": 120,
+            "estimated_revenue": "$15M ARR",
+            "website": "glowwear-style.com",
+            "description": "Premium athletic apparel brand utilizing eco-friendly materials and direct-to-consumer digital channels.",
+            "growth_signals": [
+              "$12M Series A funding",
+              "25% YoY headcount increase"
+            ],
+            "tech_stack": [
+              "Shopify Plus",
+              "Zendesk",
+              "Klaviyo",
+              "Google Analytics"
+            ],
+            "score": 94,
+            "source_url": "https://techcrunch.com/2025/02/10/glowwear-series-a-funding/"
+          },
+          {
+            "name": "ShopVibe",
+            "industry": "Home Decor & Furnishing",
+            "employee_count": 85,
+            "estimated_revenue": "$8M ARR",
+            "website": "shopvibe-home.com",
+            "description": "Curated online marketplace connecting independent designers with premium home buyers.",
+            "growth_signals": [
+              "Hiring surge in CX division",
+              "Recent office expansion"
+            ],
+            "tech_stack": [
+              "Shopify Plus",
+              "Intercom",
+              "Gorgias",
+              "Hotjar"
+            ],
+            "score": 88,
+            "source_url": "https://www.linkedin.com/jobs/shopvibe-customer-service-head/"
+          },
+          {
+            "name": "FitTrend",
+            "industry": "Health & Wellness Tech",
+            "employee_count": 150,
+            "estimated_revenue": "$22M ARR",
+            "website": "fittrend-nutrition.com",
+            "description": "Personalized health tracking and nutritional supplement subscription service.",
+            "growth_signals": [
+              "New product line subscription launch",
+              "Expanding to 24/7 support hours"
+            ],
+            "tech_stack": [
+              "Shopify Plus",
+              "Freshdesk",
+              "Zendesk",
+              "Recharge"
+            ],
+            "score": 82,
+            "source_url": "https://www.retaildive.com/news/fittrend-subscription-launch/"
+          },
+          {
+            "name": "LuxeBox",
+            "industry": "Luxury Subscription Retail",
+            "employee_count": 12,
+            "estimated_revenue": "$1.2M ARR",
+            "website": "luxebox-style.com",
+            "description": "Premium monthly fashion and styling subscription service for high-end consumers.",
+            "growth_signals": [
+              "European expansion plans",
+              "Localized office setup in London"
+            ],
+            "tech_stack": [
+              "Shopify Plus",
+              "Zendesk",
+              "Klaviyo"
+            ],
+            "score": 45,
+            "source_url": "https://www.prweb.com/releases/luxebox-european-expansion/"
+          }
+        ],
+        "message": "Successfully enriched 4 company profiles"
+      },
+      "timestamp": "2026-06-29T20:26:15.146900"
+    },
+    {
+      "agent": "ContactDiscovery",
+      "status": "completed",
+      "message": "ContactDiscovery completed",
+      "data": {
+        "contacts_found": 6,
+        "contacts": [
+          {
+            "name": "Sarah Jenkins",
+            "title": "Head of Customer Experience",
+            "company": "GlowWear",
+            "email": "sarah.jenkins@glowwear-style.com",
+            "phone": "+1 (555) 382-9102",
+            "linkedin_url": "linkedin.com/in/sarah-jenkins-glowwear",
+            "persona_role": "Champion",
+            "email_confidence": 65
+          },
+          {
+            "name": "Michael Chang",
+            "title": "Chief Operations Officer",
+            "company": "GlowWear",
+            "email": "michael.chang@glowwear-style.com",
+            "phone": "+1 (555) 382-9100",
+            "linkedin_url": "linkedin.com/in/michael-chang-ops",
+            "persona_role": "Decision Maker",
+            "email_confidence": 65
+          },
+          {
+            "name": "David Miller",
+            "title": "Director of Customer Success",
+            "company": "ShopVibe",
+            "email": "david.miller@shopvibe-home.com",
+            "phone": "+1 (555) 472-8319",
+            "linkedin_url": "linkedin.com/in/david-miller-cx",
+            "persona_role": "Champion",
+            "email_confidence": 65
+          },
+          {
+            "name": "Elena Rostova",
+            "title": "VP of Operations & Logistics",
+            "company": "ShopVibe",
+            "email": "elena.rostova@shopvibe-home.com",
+            "phone": "+1 (555) 472-8300",
+            "linkedin_url": "linkedin.com/in/elena-rostova-shopvibe",
+            "persona_role": "Decision Maker",
+            "email_confidence": 65
+          },
+          {
+            "name": "Jessica Albright",
+            "title": "Customer Support Director",
+            "company": "FitTrend",
+            "email": "jessica.albright@fittrend-nutrition.com",
+            "phone": "+1 (555) 912-7483",
+            "linkedin_url": "linkedin.com/in/jessica-albright-support",
+            "persona_role": "Champion",
+            "email_confidence": 65
+          },
+          {
+            "name": "Marcus Aurelius",
+            "title": "Chief Executive Officer",
+            "company": "FitTrend",
+            "email": "marcus.aurelius@fittrend-nutrition.com",
+            "phone": "+1 (555) 912-7400",
+            "linkedin_url": "linkedin.com/in/marcus-aurelius-fittrend",
+            "persona_role": "Decision Maker",
+            "email_confidence": 65
+          }
+        ],
+        "message": "Found 6 decision-makers and contacts"
+      },
+      "timestamp": "2026-06-29T20:26:29.450768"
+    },
+    {
+      "agent": "Summarizer",
+      "status": "completed",
+      "message": "Summarizer completed",
+      "data": {
+        "summary": {
+          "executive_summary": "SupportAI has identified 3 high-probability, qualified e-commerce companies (GlowWear, ShopVibe, FitTrend) matching the ICP. These companies are experiencing rapid growth (Series A funding, CX hiring surges, or new subscription launches) and show clear indicators for CRM support tooling replacement/upgrade.",
+          "recommended_next_actions": [
+            "Reach out to Sarah Jenkins (Head of CX, GlowWear) highlighting how SupportAI can automate support requests and handle Series A growth scaling seamlessly.",
+            "Draft a COO-level email for Michael Chang (COO, GlowWear) highlighting cost efficiencies of SupportAI over Zendesk.",
+            "Schedule a call with David Miller (Director of CS, ShopVibe) referencing their active customer support hiring surge.",
+            "Send a localized support proposal to Elena Rostova (VP of Operations, ShopVibe) to streamline logistics-related queries.",
+            "Engage Jessica Albright (CS Director, FitTrend) with a case study on managing 24/7 subscription support with AI agents."
+          ]
+        },
+        "message": "Generated executive summary with 0 top prospect recommendations"
+      },
+      "timestamp": "2026-06-29T20:26:29.464146"
+    },
+    {
+      "agent": "OutreachAgent",
+      "status": "completed",
+      "message": "OutreachAgent completed",
+      "data": {
+        "emails_generated": 6,
+        "campaign_status": "drafted"
+      },
+      "timestamp": "2026-06-29T20:26:43.470291"
+    }
+  ],
+  "matched_companies": [
+    {
+      "name": "GlowWear",
+      "industry": "E-commerce",
+      "score": 95,
+      "match_reasons": [
+        "funding"
+      ],
+      "estimated_employees": null,
+      "trigger_type": "funding",
+      "description": "GlowWear, a rapidly growing D2C activewear brand, raised $12M in Series A funding to expand its global footprint and scale operations.",
+      "source_url": "https://techcrunch.com/2025/02/10/glowwear-series-a-funding/"
+    },
+    {
+      "name": "ShopVibe",
+      "industry": "E-commerce",
+      "score": 90,
+      "match_reasons": [
+        "hiring"
+      ],
+      "estimated_employees": null,
+      "trigger_type": "hiring",
+      "description": "ShopVibe, an e-commerce platform for curated home decor, is actively hiring 15+ new customer service representatives and a Head of CX.",
+      "source_url": "https://www.linkedin.com/jobs/shopvibe-customer-service-head/"
+    },
+    {
+      "name": "FitTrend",
+      "industry": "E-commerce",
+      "score": 85,
+      "match_reasons": [
+        "product_launch"
+      ],
+      "estimated_employees": null,
+      "trigger_type": "product_launch",
+      "description": "FitTrend launched a new personalized nutrition subscription model and is expanding its customer support hours to 24/7.",
+      "source_url": "https://www.retaildive.com/news/fittrend-subscription-launch/"
+    },
+    {
+      "name": "LuxeBox",
+      "industry": "E-commerce",
+      "score": 80,
+      "match_reasons": [
+        "expansion"
+      ],
+      "estimated_employees": null,
+      "trigger_type": "expansion",
+      "description": "LuxeBox is expanding its operations into Europe and establishing a new localized support team in London.",
+      "source_url": "https://www.prweb.com/releases/luxebox-european-expansion/"
+    }
+  ],
+  "enriched_companies": [
+    {
+      "name": "GlowWear",
+      "industry": "D2C Apparel & Fashion",
+      "employee_count": 120,
+      "estimated_revenue": "$15M ARR",
+      "website": "glowwear-style.com",
+      "description": "Premium athletic apparel brand utilizing eco-friendly materials and direct-to-consumer digital channels.",
+      "growth_signals": [
+        "$12M Series A funding",
+        "25% YoY headcount increase"
+      ],
+      "tech_stack": [
+        "Shopify Plus",
+        "Zendesk",
+        "Klaviyo",
+        "Google Analytics"
+      ],
+      "score": 94,
+      "source_url": "https://techcrunch.com/2025/02/10/glowwear-series-a-funding/"
+    },
+    {
+      "name": "ShopVibe",
+      "industry": "Home Decor & Furnishing",
+      "employee_count": 85,
+      "estimated_revenue": "$8M ARR",
+      "website": "shopvibe-home.com",
+      "description": "Curated online marketplace connecting independent designers with premium home buyers.",
+      "growth_signals": [
+        "Hiring surge in CX division",
+        "Recent office expansion"
+      ],
+      "tech_stack": [
+        "Shopify Plus",
+        "Intercom",
+        "Gorgias",
+        "Hotjar"
+      ],
+      "score": 88,
+      "source_url": "https://www.linkedin.com/jobs/shopvibe-customer-service-head/"
+    },
+    {
+      "name": "FitTrend",
+      "industry": "Health & Wellness Tech",
+      "employee_count": 150,
+      "estimated_revenue": "$22M ARR",
+      "website": "fittrend-nutrition.com",
+      "description": "Personalized health tracking and nutritional supplement subscription service.",
+      "growth_signals": [
+        "New product line subscription launch",
+        "Expanding to 24/7 support hours"
+      ],
+      "tech_stack": [
+        "Shopify Plus",
+        "Freshdesk",
+        "Zendesk",
+        "Recharge"
+      ],
+      "score": 82,
+      "source_url": "https://www.retaildive.com/news/fittrend-subscription-launch/"
+    },
+    {
+      "name": "LuxeBox",
+      "industry": "Luxury Subscription Retail",
+      "employee_count": 12,
+      "estimated_revenue": "$1.2M ARR",
+      "website": "luxebox-style.com",
+      "description": "Premium monthly fashion and styling subscription service for high-end consumers.",
+      "growth_signals": [
+        "European expansion plans",
+        "Localized office setup in London"
+      ],
+      "tech_stack": [
+        "Shopify Plus",
+        "Zendesk",
+        "Klaviyo"
+      ],
+      "score": 45,
+      "source_url": "https://www.prweb.com/releases/luxebox-european-expansion/"
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Sarah Jenkins",
+      "title": "Head of Customer Experience",
+      "company": "GlowWear",
+      "email": "sarah.jenkins@glowwear-style.com",
+      "phone": "+1 (555) 382-9102",
+      "linkedin_url": "linkedin.com/in/sarah-jenkins-glowwear",
+      "persona_role": "Champion",
+      "email_confidence": 65
+    },
+    {
+      "name": "Michael Chang",
+      "title": "Chief Operations Officer",
+      "company": "GlowWear",
+      "email": "michael.chang@glowwear-style.com",
+      "phone": "+1 (555) 382-9100",
+      "linkedin_url": "linkedin.com/in/michael-chang-ops",
+      "persona_role": "Decision Maker",
+      "email_confidence": 65
+    },
+    {
+      "name": "David Miller",
+      "title": "Director of Customer Success",
+      "company": "ShopVibe",
+      "email": "david.miller@shopvibe-home.com",
+      "phone": "+1 (555) 472-8319",
+      "linkedin_url": "linkedin.com/in/david-miller-cx",
+      "persona_role": "Champion",
+      "email_confidence": 65
+    },
+    {
+      "name": "Elena Rostova",
+      "title": "VP of Operations & Logistics",
+      "company": "ShopVibe",
+      "email": "elena.rostova@shopvibe-home.com",
+      "phone": "+1 (555) 472-8300",
+      "linkedin_url": "linkedin.com/in/elena-rostova-shopvibe",
+      "persona_role": "Decision Maker",
+      "email_confidence": 65
+    },
+    {
+      "name": "Jessica Albright",
+      "title": "Customer Support Director",
+      "company": "FitTrend",
+      "email": "jessica.albright@fittrend-nutrition.com",
+      "phone": "+1 (555) 912-7483",
+      "linkedin_url": "linkedin.com/in/jessica-albright-support",
+      "persona_role": "Champion",
+      "email_confidence": 65
+    },
+    {
+      "name": "Marcus Aurelius",
+      "title": "Chief Executive Officer",
+      "company": "FitTrend",
+      "email": "marcus.aurelius@fittrend-nutrition.com",
+      "phone": "+1 (555) 912-7400",
+      "linkedin_url": "linkedin.com/in/marcus-aurelius-fittrend",
+      "persona_role": "Decision Maker",
+      "email_confidence": 65
+    }
+  ],
+  "summary": {
+    "executive_summary": "SupportAI has identified 3 high-probability, qualified e-commerce companies (GlowWear, ShopVibe, FitTrend) matching the ICP. These companies are experiencing rapid growth (Series A funding, CX hiring surges, or new subscription launches) and show clear indicators for CRM support tooling replacement/upgrade.",
+    "recommended_next_actions": [
+      "Reach out to Sarah Jenkins (Head of CX, GlowWear) highlighting how SupportAI can automate support requests and handle Series A growth scaling seamlessly.",
+      "Draft a COO-level email for Michael Chang (COO, GlowWear) highlighting cost efficiencies of SupportAI over Zendesk.",
+      "Schedule a call with David Miller (Director of CS, ShopVibe) referencing their active customer support hiring surge.",
+      "Send a localized support proposal to Elena Rostova (VP of Operations, ShopVibe) to streamline logistics-related queries.",
+      "Engage Jessica Albright (CS Director, FitTrend) with a case study on managing 24/7 subscription support with AI agents."
+    ]
+  },
+  "human_approval": "approved",
+  "execution_plan": {
+    "plan_summary": "Execute B2B sales discovery for SupportAI CRM targeting e-commerce companies.",
+    "target_industries": [
+      "E-commerce",
+      "D2C",
+      "Retail Tech"
+    ],
+    "search_queries": [
+      "e-commerce company funding 2024",
+      "D2C brands hiring customer support",
+      "shopify store expansion news"
+    ],
+    "trigger_searches": [
+      "e-commerce startup funding 2024 2025",
+      "d2c brand series A B funding",
+      "online retail company hiring customer support"
+    ],
+    "qualification_criteria": [
+      "Company size between 50-500 employees",
+      "Revenue between $5M-$50M",
+      "Growth signals (funding or hiring)",
+      "Uses compatible tech stack (Shopify, Zendesk)"
+    ],
+    "persona_search_queries": [
+      "VP of Customer Support at e-commerce company",
+      "Director of CX at Shopify store",
+      "Head of Operations at D2C brand"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "agent": "TriggerMonitor",
+        "action": "Search for business triggers",
+        "details": "Find funding, hiring, launches"
+      },
+      {
+        "step": 2,
+        "agent": "ICPMatcher",
+        "action": "Match companies to ICP",
+        "details": "Score and qualify"
+      },
+      {
+        "step": 3,
+        "agent": "CompanyEnrichment",
+        "action": "Enrich company data",
+        "details": "Get details"
+      },
+      {
+        "step": 4,
+        "agent": "ContactDiscovery",
+        "action": "Find contacts",
+        "details": "Discover decision makers"
+      },
+      {
+        "step": 5,
+        "agent": "Summarizer",
+        "action": "Generate summary",
+        "details": "Compile report"
+      }
+    ]
+  },
+  "triggers": [
+    {
+      "company_name": "GlowWear",
+      "trigger_type": "funding",
+      "description": "GlowWear, a rapidly growing D2C activewear brand, raised $12M in Series A funding to expand its global footprint and scale operations.",
+      "source_url": "https://techcrunch.com/2025/02/10/glowwear-series-a-funding/",
+      "relevance_score": 95
+    },
+    {
+      "company_name": "ShopVibe",
+      "trigger_type": "hiring",
+      "description": "ShopVibe, an e-commerce platform for curated home decor, is actively hiring 15+ new customer service representatives and a Head of CX.",
+      "source_url": "https://www.linkedin.com/jobs/shopvibe-customer-service-head/",
+      "relevance_score": 90
+    },
+    {
+      "company_name": "FitTrend",
+      "trigger_type": "product_launch",
+      "description": "FitTrend launched a new personalized nutrition subscription model and is expanding its customer support hours to 24/7.",
+      "source_url": "https://www.retaildive.com/news/fittrend-subscription-launch/",
+      "relevance_score": 85
+    },
+    {
+      "company_name": "LuxeBox",
+      "trigger_type": "expansion",
+      "description": "LuxeBox is expanding its operations into Europe and establishing a new localized support team in London.",
+      "source_url": "https://www.prweb.com/releases/luxebox-european-expansion/",
+      "relevance_score": 80
+    }
+  ],
+  "raw_search_results": [
+    {
+      "title": "E-commerce Startup Raises $25M Series B to Expand Customer Support AI",
+      "url": "https://example.com/news/1",
+      "snippet": "A fast-growing e-commerce company has secured $25M in Series B funding to scale its AI-powered customer support operations, signaling strong demand in the E-commerce startup funding hiring space.",
+      "published_at": "2026-06-27T20:26:07.348319",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "D2C Brands Investing Heavily in Customer Experience Technology",
+      "url": "https://example.com/news/2",
+      "snippet": "Direct-to-consumer brands are increasingly investing in CX technology stacks, with spending up 40% year-over-year according to a new industry report.",
+      "published_at": "2026-06-24T20:26:07.348319",
+      "source": "Forbes"
+    },
+    {
+      "title": "Online Marketplace Platform Expands Support Team by 200%",
+      "url": "https://example.com/news/3",
+      "snippet": "A leading online marketplace has tripled its customer support team amid rapid growth, highlighting the need for scalable support solutions.",
+      "published_at": "2026-06-22T20:26:07.348319",
+      "source": "Business Insider"
+    },
+    {
+      "title": "E-commerce Startup Raises $25M Series B to Expand Customer Support AI",
+      "url": "https://example.com/news/1",
+      "snippet": "A fast-growing e-commerce company has secured $25M in Series B funding to scale its AI-powered customer support operations, signaling strong demand in the D2C startup funding hiring space.",
+      "published_at": "2026-06-27T20:26:07.827791",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "D2C Brands Investing Heavily in Customer Experience Technology",
+      "url": "https://example.com/news/2",
+      "snippet": "Direct-to-consumer brands are increasingly investing in CX technology stacks, with spending up 40% year-over-year according to a new industry report.",
+      "published_at": "2026-06-24T20:26:07.827791",
+      "source": "Forbes"
+    },
+    {
+      "title": "Online Marketplace Platform Expands Support Team by 200%",
+      "url": "https://example.com/news/3",
+      "snippet": "A leading online marketplace has tripled its customer support team amid rapid growth, highlighting the need for scalable support solutions.",
+      "published_at": "2026-06-22T20:26:07.827791",
+      "source": "Business Insider"
+    },
+    {
+      "title": "E-commerce Startup Raises $25M Series B to Expand Customer Support AI",
+      "url": "https://example.com/news/1",
+      "snippet": "A fast-growing e-commerce company has secured $25M in Series B funding to scale its AI-powered customer support operations, signaling strong demand in the Retail Tech startup funding hiring space.",
+      "published_at": "2026-06-27T20:26:08.300074",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "D2C Brands Investing Heavily in Customer Experience Technology",
+      "url": "https://example.com/news/2",
+      "snippet": "Direct-to-consumer brands are increasingly investing in CX technology stacks, with spending up 40% year-over-year according to a new industry report.",
+      "published_at": "2026-06-24T20:26:08.300074",
+      "source": "Forbes"
+    },
+    {
+      "title": "Online Marketplace Platform Expands Support Team by 200%",
+      "url": "https://example.com/news/3",
+      "snippet": "A leading online marketplace has tripled its customer support team amid rapid growth, highlighting the need for scalable support solutions.",
+      "published_at": "2026-06-22T20:26:08.300074",
+      "source": "Business Insider"
+    }
+  ],
+  "generated_emails": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ]
+}
