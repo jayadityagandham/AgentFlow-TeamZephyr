@@ -1,57 +1,117 @@
-# AgentFlow AI
+<div align="center">
+  <h1>🚀 AgentFlow: Autonomous B2B Sales Pipeline</h1>
+  <p><i>An intelligent, multi-agent AI platform built by Team Zephyr</i></p>
+</div>
 
-## Team Details
+---
+
+## 👥 Team Details
 - **Team Name:** Team Zephyr
 - **Team Members:**
-  - G. Jayaditya (23071A67E8) - CSE - DS
-  - S. Vishwaksen (23071A67H6) - CSE - DS
-  - S. V. Pranav Reddy (23071A67H8) - CSE - DS
+  - **G. Jayaditya** (23071A67E8) - CSE - DS
+  - **S. Vishwaksen** (23071A67H6) - CSE - DS
+  - **S. V. Pranav Reddy** (23071A67H8) - CSE - DS
 
-## Project Overview
-AgentFlow is an autonomous, multi-agent AI platform designed to streamline B2B sales discovery and outreach. Given an objective and an Ideal Customer Profile (ICP), a team of specialized AI agents autonomously searches for business triggers (like funding or hiring), qualifies companies, enriches data, discovers key decision-makers, and drafts hyper-personalized outreach emails. It features a Human-in-the-Loop (HITL) approval step to guarantee quality before finalizing the outreach campaign.
+## 📖 Comprehensive Project Overview
 
-## GitHub Repository Link
-[Insert GitHub Link Here]
+The B2B sales discovery process is traditionally slow, manual, and prone to poor targeting. Sales Development Representatives (SDRs) spend countless hours scouring LinkedIn, reading news articles, and cross-referencing company databases just to find a few qualified leads. 
 
-## Setup Instructions
+**AgentFlow** solves this by automating the entire research and outreach pipeline using a coordinated team of AI agents. You simply provide a high-level **Objective** (e.g., "Find scaling e-commerce companies that need customer support software") and configure your **Ideal Customer Profile (ICP)**. AgentFlow takes over from there.
+
+### How it works:
+1. **Trigger Monitoring:** It scours the web for "buying signals" (e.g., recent funding rounds, massive hiring sprees, geographical expansion).
+2. **ICP Matching:** It scores the discovered companies against your strict criteria to filter out junk leads.
+3. **Deep Enrichment & Discovery:** It gathers employee counts, revenue estimates, tech stack details, and identifies the key decision-makers (Champions, Influencers, Decision Makers).
+4. **Human-in-the-Loop (HITL):** AgentFlow pauses its execution and presents a beautifully formatted Executive Summary to the human user.
+5. **Hyper-Personalized Outreach:** Once approved, the Outreach AI drafts highly customized emails leveraging the exact business triggers and pain points discovered in step 1.
+
+## ✨ Key Features
+- **Multi-Agent Orchestration:** 7 distinct AI agents (Planner, TriggerMonitor, ICPMatcher, Enrichment, Discovery, Summarizer, Outreach) working in tandem via a Shared Memory state.
+- **Real-Time UI Streaming:** Watch the agents "think" and execute in real-time on the frontend via Server-Sent Events (SSE).
+- **Human-in-the-Loop Safeguards:** Ensure brand safety by verifying the AI's research before generating automated emails.
+- **Dynamic Fallbacks:** Built-in mock data generation ensures the application runs flawlessly even if LLM API limits are reached.
+
+## 🛠️ Technology Stack
+- **Frontend:** Next.js, React 18, Tailwind CSS, Shadcn UI, Lucide Icons.
+- **Backend:** FastAPI, Python, Uvicorn, asyncio.
+- **AI / LLMs:** Google Gemini API (gemini-1.5-pro) and Groq (Llama-3).
+
+---
+
+## 🔗 GitHub Repository Link
+https://github.com/jayadityagandham/AgentFlow-TeamZephyr
+
+---
+
+## ⚙️ Detailed Setup Instructions
+
+Follow these instructions to run the project locally on your machine.
 
 ### Prerequisites
-- Node.js (v18+)
-- Python (v3.10+)
+- **Node.js** (v18 or higher)
+- **Python** (v3.10 or higher)
+- **Git**
 
-### Backend Setup
-1. Open a terminal and navigate to the `backend` directory.
-2. Create and activate a virtual environment:
-   ```bash
-   python -m venv venv
-   # On Windows:
-   venv\Scripts\activate
-   # On Mac/Linux:
-   source venv/bin/activate
-   ```
-3. Install the required dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Set your environment variables for the LLMs (e.g., `GEMINI_API_KEY` or `GROQ_API_KEY`) in a `.env` file or export them.
-5. Start the backend server:
-   ```bash
-   uvicorn app.main:app --reload
-   ```
-   The backend will run on `http://127.0.0.1:8000`.
+### 1. Clone the Repository
+```bash
+git clone https://github.com/jayadityagandham/AgentFlow-TeamZephyr.git
+cd AgentFlow-TeamZephyr
+```
 
-### Frontend Setup
-1. Open a new terminal and navigate to the `frontend` directory.
-2. Install the required npm packages:
-   ```bash
-   npm install
-   ```
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
-4. Open your browser and navigate to `http://localhost:3000`.
+### 2. Backend Setup
+The backend is powered by FastAPI and requires a Python virtual environment.
 
-## Any Additional Notes
-- The application uses mock data as fallbacks if API keys are not provided. 
-- Ensure that port 8000 (Backend) and port 3000 (Frontend) are available before starting the servers.
+```bash
+# Navigate to the backend folder
+cd backend
+
+# Create a virtual environment
+python -m venv venv
+
+# Activate the virtual environment
+# --> On Windows:
+venv\Scripts\activate
+# --> On macOS/Linux:
+source venv/bin/activate
+
+# Install the required Python dependencies
+pip install -r requirements.txt
+
+# Start the FastAPI server
+uvicorn app.main:app --reload
+```
+*The backend server should now be running at `http://127.0.0.1:8000`.*
+
+### 3. API Keys (Optional but Recommended)
+By default, the application will use built-in mock responses if API keys are missing. To unleash the full power of the LLMs, set the following environment variables in your terminal (or in a `.env` file in the backend folder):
+- `GEMINI_API_KEY`: Your Google Gemini API Key.
+- `GROQ_API_KEY`: Your Groq API Key.
+
+### 4. Frontend Setup
+The frontend is built with Next.js and Tailwind CSS. Open a **new terminal window** (keep the backend running in the first one).
+
+```bash
+# Navigate to the frontend folder
+cd frontend
+
+# Install Node dependencies
+npm install
+
+# Start the Next.js development server
+npm run dev
+```
+*The frontend should now be running at `http://localhost:3000`.*
+
+---
+
+## 🎯 Usage Guide
+1. Open `http://localhost:3000` in your browser.
+2. Click **"New Campaign"** in the sidebar.
+3. Enter an objective, configure the industries, employee range, and target personas.
+4. Click **Start Workflow**. You will be redirected to the live monitoring dashboard.
+5. Watch the **Technical Logs** tab as the agents execute their tasks in real-time.
+6. Once the Summarizer agent finishes, a **Human-in-the-Loop Review** card will appear. Read the Executive Summary and click **Approve & Execute**.
+7. Navigate to the newly unlocked **Outreach** tab to view the highly personalized emails generated by the final agent.
+
+---
+*Built with ❤️ by Team Zephyr.*
